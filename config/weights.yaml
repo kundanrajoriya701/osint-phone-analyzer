@@ -1,0 +1,10 @@
+weights:
+  invalid_number: 40
+  voip_line: 30
+  premium_rate: 25
+  api_flagged_inactive: 25
+  missing_carrier: 10
+
+thresholds:
+  medium: 30
+  high: 60

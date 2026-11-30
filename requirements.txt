@@ -1,0 +1,8 @@
+phonenumbers>=8.13.40
+pydantic>=2.7.0
+aiohttp>=3.14.5
+PyYAML>=6.0.4
+streamlit>=1.67.0
+pandas>=2.2.0
+fpdf2>=2.9.0
+pytest>=8.0.0
